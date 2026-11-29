@@ -1,0 +1,16 @@
+doc1: l esperance de tunis a gagne le match au stade de rades
+doc2: le club africain prepare le derby contre l esperance
+doc3: le gardien a arrete un penalty a la derniere minute
+doc4: l etoile du sahel joue a sousse devant ses supporters
+doc5: le cs sfaxien a marque deux buts en deuxieme mi temps
+doc6: l entraineur a change la tactique apres le premier but
+doc7: le derby de tunis attire des milliers de supporters au stade
+doc8: l arbitre a siffle un penalty pour le cs sfaxien
+doc9: le gardien de l etoile du sahel a ete elu meilleur joueur
+doc10: la ligue des champions africaine commence en septembre
+doc11: le club africain a perdu le match a domicile
+doc12: les supporters du cs sfaxien ont rempli le stade taieb mhiri
+doc13: le joueur a marque un but de la tete sur corner
+doc14: l esperance et l etoile se qualifient en ligue des champions
+doc15: le match a ete arrete a cause de la pluie
+doc16: l entraineur du club africain a ete remplace

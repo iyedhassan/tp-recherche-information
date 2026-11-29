@@ -1,0 +1,12 @@
+doc1: le chat dort dans la maison
+doc2: la maison est grande et belle
+doc3: le chien court dans le jardin
+doc4: belle maison avec jardin et terrasse
+doc5: le chat joue avec le chien dans le jardin
+doc6: une petite maison au bord de la mer
+doc7: la terrasse donne sur un grand jardin fleuri
+doc8: le chien garde la maison pendant la nuit
+doc9: une belle vue sur la mer depuis la terrasse
+doc10: le jardin de la maison est plein de fleurs
+doc11: le chat noir dort sur la terrasse au soleil
+doc12: appartement moderne sans jardin en centre ville

@@ -1,0 +1,40 @@
+D1	Information retrieval systems use inverted indexes for efficient search
+D2	The vector space model represents documents and queries as vectors
+D3	Boolean retrieval uses AND OR and NOT operators
+D4	TF IDF measures the importance of terms in documents
+D5	Search engines rank documents according to their relevance
+D6	BM25 is a ranking function used in information retrieval
+D7	Neural information retrieval uses deep learning models
+D8	Dense retrieval represents queries and documents using embeddings
+D9	Vector databases support similarity search over embeddings
+D10	Search engines use inverted indexes to retrieve documents efficiently
+D11	An inverted index maps each term to the list of documents containing it
+D12	Probabilistic retrieval models estimate the probability that a document is relevant
+D13	The boolean model returns documents that exactly match the query without any ranking
+D14	Cosine similarity compares the angle between a query vector and a document vector
+D15	Term frequency counts how many times a term appears in a document
+D16	Inverse document frequency gives more weight to rare terms of the collection
+D17	Information retrieval is the task of finding relevant documents for a user query
+D18	Stemming reduces words to their root form before indexing
+D19	Stopwords such as the and of are removed during text preprocessing
+D20	Web search engines crawl and index billions of pages
+D21	Sparse retrieval relies on exact term matching while dense retrieval uses embeddings
+D22	Transformer models such as BERT produce contextual embeddings for text
+D23	The retrieval model ranks documents using term weights and document length
+D24	Relevance feedback uses user judgments to improve the initial query
+D25	Evaluation of search engines uses precision recall and mean average precision
+D26	blockchain ledger records payments between banks merchants customers wallets miners tokens nodes
+D27	blockchain ledger blockchain records payments blockchain between banks merchants customers wallets miners
+D28	blockchain blockchain blockchain blockchain blockchain ledger blockchain blockchain blockchain payments blockchain blockchain
+D29	blockchain blockchain blockchain secure distributed ledger
+D30	The blockchain story began in 2008 when bitcoin appeared after the financial crisis. Since then banks governments startups artists farmers hospitals universities and logistics companies have tested a blockchain for payments supply chains medical records land registries voting diplomas music royalties carbon credits insurance claims and identity cards. Critics point to energy consumption slow throughput legal uncertainty speculative bubbles and fraud, while supporters praise transparency resilience traceability and the absence of intermediaries in a public blockchain network run by volunteers worldwide
+D31	A retrieval model defines how documents are scored for a query. In the vector space model documents and queries are vectors, in the probabilistic model the score estimates relevance, and in the language model approach each document is a small language model. Choosing the retrieval model changes the ranking of documents
+D32	Dense retrieval encodes the query and every passage into embeddings with a neural encoder. Retrieval then becomes a nearest neighbour search over the embeddings. Dense retrieval finds paraphrases that exact term matching misses, but the embeddings need a lot of memory
+D33	Building an inverted index is the first step of a search engine. The indexer reads each document, extracts terms and appends the document identifier to the postings list of each term. At search time the engine only reads the postings of the query terms
+D34	Raw term frequency grows without limit, so weighting schemes dampen it with a logarithm or a saturation function. A term repeated ten times is not ten times more important. Good term weighting also uses document frequency and document length
+D35	To evaluate a search engine we need a test collection made of documents, queries and relevance judgments. Evaluation measures such as precision, recall, MAP and nDCG compare the ranking of the engine with the judgments
+D36	Similarity between two vectors can be measured with the dot product, the cosine of their angle or the euclidean distance. Cosine similarity ignores vector length, which is useful when documents have different sizes
+D37	retrieval retrieval retrieval retrieval retrieval retrieval retrieval retrieval best retrieval site click here retrieval retrieval
+D38	The city library reorganised its shelves this summer. Visitors can now find novels, comics and travel guides more easily, and the information desk helps students looking for old newspapers and maps
+D39	In the boolean model a query combines terms with operators. AND keeps documents containing all terms, OR keeps documents containing at least one term and NOT removes documents containing a term. Boolean retrieval gives no ranking, a document either matches or not
+D40	Ranking documents by relevance is the main goal of modern search engines. The ranking function combines term weights, document length and sometimes popularity signals to sort the results

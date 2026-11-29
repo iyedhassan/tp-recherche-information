@@ -1,0 +1,14 @@
+doc1: le sport regulier ameliore la sante du coeur
+doc2: une alimentation riche en fruits protege contre les maladies
+doc3: le sommeil aide le cerveau a se reposer
+doc4: le medecin conseille de boire de l eau chaque jour
+doc5: le stress chronique fatigue le coeur et le cerveau
+doc6: la marche quotidienne est un sport doux pour les seniors
+doc7: les vaccins protegent contre plusieurs maladies infectieuses
+doc8: une bonne alimentation et un bon sommeil renforcent l immunite
+doc9: le sucre en exces augmente le risque de diabete
+doc10: le medecin surveille la tension et le coeur du patient
+doc11: boire de l eau ameliore la concentration du cerveau
+doc12: le sport et le sommeil reduisent le stress
+doc13: les fruits et legumes apportent des vitamines
+doc14: le diabete est une maladie chronique qui demande un suivi medical

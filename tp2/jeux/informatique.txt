@@ -1,0 +1,15 @@
+doc1: python est un langage de programmation simple et lisible
+doc2: java est un langage oriente objet utilise en entreprise
+doc3: une base de donnees relationnelle utilise le langage sql
+doc4: le reseau internet relie des millions de machines
+doc5: python est tres utilise en intelligence artificielle et en science des donnees
+doc6: un compilateur traduit un programme en langage machine
+doc7: les bases de donnees nosql stockent des documents json
+doc8: le protocole tcp assure une transmission fiable sur le reseau
+doc9: git permet de gerer les versions du code source
+doc10: un algorithme de tri classe les donnees dans un ordre precis
+doc11: le serveur web repond aux requetes http des clients du reseau
+doc12: java et python proposent des bibliotheques pour le reseau
+doc13: une api rest echange des donnees au format json
+doc14: la complexite d un algorithme mesure son temps d execution
+doc15: le systeme linux est tres utilise sur les serveurs
