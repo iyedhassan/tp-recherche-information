@@ -1,0 +1,11 @@
+query_id	texte
+q1	inverted index
+q2	dense retrieval embeddings
+q3	boolean retrieval operators
+q4	how terms are weighted with tf idf
+q5	cosine similarity between query and document vectors
+q6	measuring the quality of a search engine
+q7	neural networks for ranking
+q8	text normalization before indexing
+q9	probability of relevance
+q10	user feedback on results
